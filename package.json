@@ -57,22 +57,22 @@
     "querystring": "0.2.0",
     "simple-mock": "0.8.0",
     "simple-statistics": "5.1.0",
-    "superagent": "3.0.0",
+    "superagent": "10.2.2",
     "winston": "2.3.0",
-    "ws": "3.3.1"
+    "ws": "5.2.4"
   },
   "devDependencies": {
     "@types/mocha": "2.2.33",
     "expect.js": "0.3.1",
     "markdown-magic": "0.1.20",
     "markdown-magic-version-badge": "1.1.1",
-    "mocha": "3.2.0",
+    "mocha": "11.7.5",
     "nock": "9.0.2",
-    "nyc": "11.1.0",
+    "nyc": "17.1.0",
     "source-map-support": "0.4.16",
     "ts-node": "^5.0.1",
     "tslint": "^5.9.1",
-    "typedoc": "0.11.1",
+    "typedoc": "0.28.14",
     "typescript": "^2.7.2"
   }
 }
